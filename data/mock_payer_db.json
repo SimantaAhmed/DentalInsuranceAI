@@ -1,0 +1,113 @@
+{
+  "payers": {
+    "BCD-BlueCross Dental": {
+      "payer_id": "BCD001",
+      "plans": {
+        "BCD-PPO-100": {
+          "plan_name": "BlueCross Dental PPO 100",
+          "annual_maximum": 1500.0,
+          "deductible": 50.0,
+          "coverage": {
+            "preventive": 100,
+            "basic": 80,
+            "major": 50,
+            "orthodontics": 0
+          },
+          "waiting_periods_months": {
+            "preventive": 0,
+            "basic": 0,
+            "major": 12
+          },
+          "frequency_limits": {
+            "D0120": "2 per calendar year",
+            "D1110": "2 per calendar year",
+            "D0274": "1 per calendar year",
+            "D2740": "1 per tooth per 60 months"
+          }
+        }
+      }
+    },
+    "DSL-DeltaSmile": {
+      "payer_id": "DSL002",
+      "plans": {
+        "DSL-HMO-BASIC": {
+          "plan_name": "DeltaSmile HMO Basic",
+          "annual_maximum": 1000.0,
+          "deductible": 75.0,
+          "coverage": {
+            "preventive": 100,
+            "basic": 70,
+            "major": 40,
+            "orthodontics": 0
+          },
+          "waiting_periods_months": {
+            "preventive": 0,
+            "basic": 6,
+            "major": 12
+          },
+          "frequency_limits": {
+            "D0120": "2 per calendar year",
+            "D1110": "1 per 6 months",
+            "D2740": "1 per tooth per 84 months"
+          }
+        }
+      }
+    }
+  },
+  "members": {
+    "BCD001-884521": {
+      "member_id": "884521",
+      "payer_id": "BCD001",
+      "plan_code": "BCD-PPO-100",
+      "first_name": "Jordan",
+      "last_name": "Reyes",
+      "date_of_birth": "1991-03-14",
+      "effective_date": "2025-01-01",
+      "termination_date": null,
+      "status": "active",
+      "annual_maximum_used": 320.0,
+      "deductible_met": 50.0,
+      "history": [
+        { "code": "D0120", "date": "2026-01-15" },
+        { "code": "D1110", "date": "2026-01-15" }
+      ]
+    },
+    "DSL002-115090": {
+      "member_id": "115090",
+      "payer_id": "DSL002",
+      "plan_code": "DSL-HMO-BASIC",
+      "first_name": "Priya",
+      "last_name": "Nair",
+      "date_of_birth": "1988-11-02",
+      "effective_date": "2026-05-01",
+      "termination_date": null,
+      "status": "active",
+      "annual_maximum_used": 0.0,
+      "deductible_met": 0.0,
+      "history": []
+    },
+    "BCD001-772301": {
+      "member_id": "772301",
+      "payer_id": "BCD001",
+      "plan_code": "BCD-PPO-100",
+      "first_name": "Sam",
+      "last_name": "Okafor",
+      "date_of_birth": "1975-07-22",
+      "effective_date": "2024-01-01",
+      "termination_date": "2026-03-31",
+      "status": "terminated",
+      "annual_maximum_used": 1210.0,
+      "deductible_met": 50.0,
+      "history": []
+    }
+  },
+  "procedure_categories": {
+    "D0120": { "description": "Periodic oral evaluation", "category": "preventive" },
+    "D0274": { "description": "Bitewings - four radiographic images", "category": "preventive" },
+    "D1110": { "description": "Prophylaxis - adult cleaning", "category": "preventive" },
+    "D2391": { "description": "Resin-based composite - one surface, posterior", "category": "basic" },
+    "D7140": { "description": "Extraction, erupted tooth", "category": "basic" },
+    "D2740": { "description": "Crown - porcelain/ceramic", "category": "major" },
+    "D2750": { "description": "Crown - porcelain fused to high noble metal", "category": "major" }
+  }
+}
