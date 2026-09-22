@@ -13,7 +13,7 @@ def run(request_text: str) -> str:
 
 if __name__ == "__main__":
     text = " ".join(sys.argv[1:]) or (
-        "Please verify eligibility for member id 884521 with BCD001 "
+        "Please verify eligibility for member id 884521 with NWD001 "
         "for a D1110 cleaning on 2026-07-10."
     )
     print(run(text))
