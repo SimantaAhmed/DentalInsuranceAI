@@ -1,10 +1,11 @@
 {
   "payers": {
-    "BCD-BlueCross Dental": {
-      "payer_id": "BCD001",
+    "NWD001": {
+      "payer_id": "NWD001",
+      "payer_name": "Northwind Dental (fictional)",
       "plans": {
-        "BCD-PPO-100": {
-          "plan_name": "BlueCross Dental PPO 100",
+        "NWD-PPO-100": {
+          "plan_name": "Northwind Dental PPO 100",
           "annual_maximum": 1500.0,
           "deductible": 50.0,
           "coverage": {
@@ -19,19 +20,20 @@
             "major": 12
           },
           "frequency_limits": {
-            "D0120": "2 per calendar year",
-            "D1110": "2 per calendar year",
-            "D0274": "1 per calendar year",
-            "D2740": "1 per tooth per 60 months"
+            "D0120": { "max": 2, "per": "calendar_year" },
+            "D1110": { "max": 2, "per": "calendar_year" },
+            "D0274": { "max": 1, "per": "calendar_year" },
+            "D2740": { "max": 1, "per": "months", "months": 60, "per_tooth": true }
           }
         }
       }
     },
-    "DSL-DeltaSmile": {
-      "payer_id": "DSL002",
+    "HBV002": {
+      "payer_id": "HBV002",
+      "payer_name": "Harbourview Dental (fictional)",
       "plans": {
-        "DSL-HMO-BASIC": {
-          "plan_name": "DeltaSmile HMO Basic",
+        "HBV-HMO-BASIC": {
+          "plan_name": "Harbourview Dental HMO Basic",
           "annual_maximum": 1000.0,
           "deductible": 75.0,
           "coverage": {
@@ -46,19 +48,19 @@
             "major": 12
           },
           "frequency_limits": {
-            "D0120": "2 per calendar year",
-            "D1110": "1 per 6 months",
-            "D2740": "1 per tooth per 84 months"
+            "D0120": { "max": 2, "per": "calendar_year" },
+            "D1110": { "max": 1, "per": "months", "months": 6 },
+            "D2740": { "max": 1, "per": "months", "months": 84, "per_tooth": true }
           }
         }
       }
     }
   },
   "members": {
-    "BCD001-884521": {
+    "NWD001-884521": {
       "member_id": "884521",
-      "payer_id": "BCD001",
-      "plan_code": "BCD-PPO-100",
+      "payer_id": "NWD001",
+      "plan_code": "NWD-PPO-100",
       "first_name": "Jordan",
       "last_name": "Reyes",
       "date_of_birth": "1991-03-14",
@@ -68,14 +70,15 @@
       "annual_maximum_used": 320.0,
       "deductible_met": 50.0,
       "history": [
+        { "code": "D2740", "date": "2025-06-10", "tooth": "14" },
         { "code": "D0120", "date": "2026-01-15" },
         { "code": "D1110", "date": "2026-01-15" }
       ]
     },
-    "DSL002-115090": {
+    "HBV002-115090": {
       "member_id": "115090",
-      "payer_id": "DSL002",
-      "plan_code": "DSL-HMO-BASIC",
+      "payer_id": "HBV002",
+      "plan_code": "HBV-HMO-BASIC",
       "first_name": "Priya",
       "last_name": "Nair",
       "date_of_birth": "1988-11-02",
@@ -84,12 +87,14 @@
       "status": "active",
       "annual_maximum_used": 0.0,
       "deductible_met": 0.0,
-      "history": []
+      "history": [
+        { "code": "D1110", "date": "2026-06-01" }
+      ]
     },
-    "BCD001-772301": {
+    "NWD001-772301": {
       "member_id": "772301",
-      "payer_id": "BCD001",
-      "plan_code": "BCD-PPO-100",
+      "payer_id": "NWD001",
+      "plan_code": "NWD-PPO-100",
       "first_name": "Sam",
       "last_name": "Okafor",
       "date_of_birth": "1975-07-22",
